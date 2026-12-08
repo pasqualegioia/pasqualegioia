@@ -41,7 +41,7 @@
   ━━━━━━━━━━━━ &nbsp; <kbd><b>⏳ SOON · UPCOMING · SOON ⏳</b></kbd> &nbsp; ━━━━━━━━━━━━
 </p>
 
-<!--<img src="https://img.shields.io/badge/UPCOMING_•_JAN_2027-2563EB?style=flat" valign="middle" /> Master's Thesis & Intern @ [Volkswagen AG](https://www.volkswagen-group.com/en) *(Wolfsburg)* — Joining the **Car Communication Security (ESEC 3)** team to work on vehicle communication security and ECU vulnerability testing.-->
+<img src="https://img.shields.io/badge/UPCOMING_•_JAN_2027-2563EB?style=flat" valign="middle" /> Master's Thesis & Intern @ [Volkswagen AG](https://www.volkswagen-group.com/en) *(Wolfsburg)* — Joining the **Car Communication Security (ESEC 3)** team to work on vehicle communication security and ECU vulnerability testing.
 
 ---
 
